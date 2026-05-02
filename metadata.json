@@ -1,0 +1,6 @@
+{
+  "name": "MedVault",
+  "description": "Portable digital health record system for patients and doctors with QR-code based quick sharing.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
